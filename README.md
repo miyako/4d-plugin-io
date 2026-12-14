@@ -53,6 +53,12 @@ python3 -B tests/ownership/preserve.py
 python3 -B tests/ownership/run.py --output /absolute/temporary/output
 ```
 
+`preserve.py` requires every baseline file outside `.github/` to stay byte-exact,
+except `C_PICTURE.cpp` and this README. In `Info.plist`, `InfoPlist.strings` and
+`project.pbxproj` only the coordinated version values may change, so manual
+bumps pass. Release lifecycle files under `.github/` are covered by the
+lifecycle tests instead.
+
 The harness compiles actual production sources, all wrappers and the FULL
 UNCHANGED SDK. Only engine callback operations and dispatcher libc I/O are
 stubbed; no real file, device or network input is opened. Exact ASCII, BMP,
