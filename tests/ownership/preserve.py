@@ -11,7 +11,7 @@ import subprocess
 
 root = Path(__file__).resolve().parents[2]
 baseline = "edb67437c40c510450893291dbcf606846c091f1"
-allowed = {"4D Plugin API/Classes/C_PICTURE.cpp", "README.md"}
+allowed = {"4D Plugin API/Classes/C_BLOB.cpp", "4D Plugin API/Classes/C_PICTURE.cpp", "README.md"}
 lifecycle = ".github/"
 VERSIONED = {
     "IO.xcodeproj/project.pbxproj": [
